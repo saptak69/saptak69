@@ -72,7 +72,7 @@ A music streaming platform I am growing from a web player into a complete produc
 
 ## Toolbox
 
-| | |
+| Area | Tools |
 | --- | --- |
 | **Languages** | TypeScript, JavaScript, Kotlin, Java, SQL |
 | **Frontend** | React 19, Next.js, TanStack Start, Vite, Tailwind CSS, Jetpack Compose |
