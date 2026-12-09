@@ -1,90 +1,45 @@
 <div align="center">
 
-# Saptak Mondal
-
-**Full-stack engineer · Kolkata, India**
-
-I build products end to end: the interface people touch, the services behind it, and the details that make it feel right.
+<img src="assets/hero.svg" alt="Saptak Mondal, full-stack engineer from Kolkata" width="100%" />
 
 <br />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-6C63FF?style=flat-square&logo=vercel&logoColor=white)](https://saptak-mondal-portfolio.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saptak-mondal-448b8b40b)
-[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Saptak_Mondal_)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:saptakmondal.official@gmail.com)
-![Open to SDE and full-stack roles](https://img.shields.io/badge/Open%20to-SDE%20%2F%20Full--Stack%20roles-00C853?style=flat-square)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-12152a?style=for-the-badge&logo=vercel&logoColor=8b7cff&labelColor=12152a)](https://saptak-mondal-portfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-12152a?style=for-the-badge&logo=linkedin&logoColor=8b7cff&labelColor=12152a)](https://www.linkedin.com/in/saptak-mondal-448b8b40b)
+[![X](https://img.shields.io/badge/X-12152a?style=for-the-badge&logo=x&logoColor=8b7cff&labelColor=12152a)](https://x.com/Saptak_Mondal_)
+[![Email](https://img.shields.io/badge/EMAIL-12152a?style=for-the-badge&logo=gmail&logoColor=8b7cff&labelColor=12152a)](mailto:saptakmondal.official@gmail.com)
 
 </div>
 
----
+<br />
 
-## Currently building: Sonara
+<img src="assets/h-building.svg" alt="Now building" width="100%" />
 
-A music streaming platform I am growing from a web player into a complete product.
+<a href="https://github.com/saptak69/Sonara"><img src="assets/sonara.svg" alt="Sonara: a music platform for web and Android" width="100%" /></a>
 
-- **Web:** TanStack Start, React 19, PostgreSQL, resilient HTTP 206 stream proxying and synced lyrics.
-- **Native Android:** Kotlin, Jetpack Compose and Media3, with background playback, offline-first sync and a single haptics layer.
-- **Recommendations:** a per-listener, time-of-day taste model that ranks music for the moment, with Gemini writing taste profiles and shelf titles in the background.
-- **Search:** YouTube Music style results with a top result, songs, albums and artist pages.
+<br />
 
-[![Repository](https://img.shields.io/badge/Repository-6C63FF?style=flat-square&logo=github&logoColor=white)](https://github.com/saptak69/Sonara)
-[![Live](https://img.shields.io/badge/Live-00C853?style=flat-square&logo=vercel&logoColor=white)](https://sonara-murex.vercel.app)
+<img src="assets/h-work.svg" alt="Selected work" width="100%" />
 
----
+<p align="center">
+<a href="https://github.com/saptak69/Nexus"><img src="assets/card-nexus.svg" alt="Nexus" width="49%" /></a>
+<a href="https://github.com/saptak69/PlotHole"><img src="assets/card-plothole.svg" alt="PlotHole" width="49%" /></a>
+<a href="https://github.com/saptak69/Mangrove"><img src="assets/card-mangrove.svg" alt="Mangrove" width="49%" /></a>
+<a href="https://github.com/saptak69/warlord-game"><img src="assets/card-warlord.svg" alt="Warlord" width="49%" /></a>
+</p>
 
-## Selected work
+<br />
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/saptak69/Nexus">Nexus</a></h3>
-<p>Real-time communication hub with Spring Boot WebSocket signaling, WebRTC peer-to-peer media and Docker Compose orchestration.</p>
-<p><sub>Java 21 · Spring Boot 3 · WebSockets · Docker · React</sub></p>
-<a href="https://github.com/saptak69/Nexus"><img src="https://img.shields.io/badge/Repository-6C63FF?style=flat-square&logo=github&logoColor=white"/></a>
-<a href="https://nexus-chat-iota-dun.vercel.app"><img src="https://img.shields.io/badge/Live-00C853?style=flat-square&logo=vercel&logoColor=white"/></a>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/saptak69/PlotHole">PlotHole</a></h3>
-<p>A community for film lovers to browse, log and review movies, covered by Playwright end-to-end tests.</p>
-<p><sub>React · Node.js · Express · Playwright · SQLite / Postgres</sub></p>
-<a href="https://github.com/saptak69/PlotHole"><img src="https://img.shields.io/badge/Repository-6C63FF?style=flat-square&logo=github&logoColor=white"/></a>
-<a href="https://plot-hole.vercel.app"><img src="https://img.shields.io/badge/Live-00C853?style=flat-square&logo=vercel&logoColor=white"/></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/saptak69/Mangrove">Mangrove</a></h3>
-<p>Full-stack storefront with cart and checkout flows, JWT authentication, order tracking and an admin catalog.</p>
-<p><sub>JavaScript · React · Node.js · Express · MongoDB</sub></p>
-<a href="https://github.com/saptak69/Mangrove"><img src="https://img.shields.io/badge/Repository-6C63FF?style=flat-square&logo=github&logoColor=white"/></a>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/saptak69/warlord-game">Warlord</a></h3>
-<p>A tactical 3D first-person shooter that runs in the browser, with synthesized audio.</p>
-<p><sub>Three.js · Tone.js · Tailwind CSS</sub></p>
-<a href="https://github.com/saptak69/warlord-game"><img src="https://img.shields.io/badge/Repository-6C63FF?style=flat-square&logo=github&logoColor=white"/></a>
-<a href="https://warlord-game.vercel.app"><img src="https://img.shields.io/badge/Live-00C853?style=flat-square&logo=vercel&logoColor=white"/></a>
-</td>
-</tr>
-</table>
+<img src="assets/h-toolbox.svg" alt="Toolbox" width="100%" />
 
----
+<img src="assets/toolbox.svg" alt="TypeScript, JavaScript, Kotlin, Java, SQL; React, Next.js, TanStack Start, Vite, Tailwind, Jetpack Compose; Node.js, Express, Spring Boot, PostgreSQL, MongoDB, WebSockets; Playwright, Docker, GitHub Actions, Vercel" width="100%" />
 
-## Toolbox
-
-| Area | Tools |
-| --- | --- |
-| **Languages** | TypeScript, JavaScript, Kotlin, Java, SQL |
-| **Frontend** | React 19, Next.js, TanStack Start, Vite, Tailwind CSS, Jetpack Compose |
-| **Backend and data** | Node.js, Express, Spring Boot, PostgreSQL, MongoDB, WebSockets |
-| **Quality and delivery** | Playwright, node:test, Docker, GitHub Actions, Vercel |
-
----
+<br />
 
 <div align="center">
 
 [![GitHub streak](https://streak-stats.demolab.com?user=saptak69&theme=tokyonight&hide_border=true&background=00000000)](https://git.io/streak-stats)
 
-<sub>If you are building something thoughtful and hiring, I would like to hear about it.</sub>
+<img src="assets/footer.svg" alt="Building something thoughtful? I would like to hear about it." width="100%" />
 
 </div>
